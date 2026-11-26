@@ -1,0 +1,22 @@
+{
+  "name": "enletrados",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Juegos de palabras en español neutro para Latinoamérica",
+  "scripts": {
+    "datos": "sh herramientas/descargar_datos.sh",
+    "generar": "node herramientas/generar.js",
+    "generar:vigentes": "node herramientas/generar.js --vigentes",
+    "revisar": "node herramientas/revisar_pistas.js",
+    "probar": "node herramientas/probar_niveles.js",
+    "construir": "node herramientas/construir.js",
+    "start": "node herramientas/servidor.js",
+    "dev": "node herramientas/servidor.js --vigilar",
+    "capturas": "node herramientas/pruebas/capturas.js",
+    "kenney": "sh herramientas/descargar_kenney.sh",
+    "pueblo": "node herramientas/pueblo/armar.js && node herramientas/pueblo/escenas.js",
+    "escenas": "node herramientas/pruebas/escenas.js",
+    "anuncio": "node herramientas/videos/anuncio.js",
+    "videos": "node herramientas/videos/guiones.js todos"
+  }
+}
